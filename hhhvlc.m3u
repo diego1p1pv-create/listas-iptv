@@ -1,0 +1,84 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ghi789.png" group-title="Deportes",beIN Sports 3 HD
+http://127.0.0.1:6878/ace/getstream?id=731bd3336ec0986ff9100efe40dbaf1473a22cf8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xyz456.png" group-title="Deportes",Movistar LaLiga HD
+http://127.0.0.1:6878/ace/getstream?id=00c9bc9c5d7d87680a5a6bed349edfa775a89947
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/def123.png" group-title="Deportes",LaLiga TV HiperMotion HD
+http://127.0.0.1:6878/ace/getstream?id=87bb542f974b6b9e89d0f2e20ed6dc93426f4be0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/abc789.png" group-title="Deportes",TV HiperMotion OP 2 HD
+http://127.0.0.1:6878/ace/getstream?id=87bb542f974b6b9e89d0f2e20ed6dc93426f4be0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jkl012.png" group-title="Deportes",Liga HiperMotion 2 HD
+http://127.0.0.1:6878/ace/getstream?id=709075831bf5c41ed0a20dfbd640aab6c28971f8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dazn.png" group-title="Deportes",DAZN LaLiga HD
+http://127.0.0.1:6878/ace/getstream?id=74defb8f4ed3a917fd07c21b34f43c17107ec618
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dazn-op2.png" group-title="Deportes",DAZN LaLiga OP 2 720p
+http://127.0.0.1:6878/ace/getstream?id=4e6d9cf7d177366045d33cd8311d8b1d7f4bed1f
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mov-op2.png" group-title="Deportes",Movistar LaLiga OP 2 HD
+http://127.0.0.1:6878/ace/getstream?id=00c9bc9c5d7d87680a5a6bed349edfa775a89947
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dazn1.png" group-title="Deportes",DAZN 1 HD
+http://127.0.0.1:6878/ace/getstream?id=7ba1f321f4d0791b7ebd42f41a07c1cd1479e784
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mplus.png" group-title="Deportes",Movistar Plus HD
+http://127.0.0.1:6878/ace/getstream?id=199190e3f28c1de0be34bccf0d3568dc65209b99
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ucl3.png" group-title="Deportes",Movistar Liga de Campeones 3 HD
+http://127.0.0.1:6878/ace/getstream?id=4416843c96b7f7a1bc55c476091a60fff0922bc7
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dazn-op3.png" group-title="Deportes",DAZN LaLiga OP 3
+http://127.0.0.1:6878/ace/getstream?id=4e6d9cf7d177366045d33cd8311d8b1d7f4bed1f
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mov-op3.png" group-title="Deportes",Movistar LaLiga OP 3 HD
+http://127.0.0.1:6878/ace/getstream?id=4b528d10eaad747ddf52251206177573ee3e9f74
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hiper-op3.png" group-title="Deportes",LaLiga HiperMotion OP 3 HD
+http://127.0.0.1:6878/ace/getstream?id=a4f072c9b614323ac1258a175f868a909ea3c8cd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dazn2.png" group-title="Deportes",DAZN LaLiga 2 HD
+http://127.0.0.1:6878/ace/getstream?id=a231b2fa1f7754433efeb8bb8d69d7b9096dcba8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vamos.png" group-title="Deportes",Movistar Vamos HD
+http://127.0.0.1:6878/ace/getstream?id=c7c81acdd1a03ecc418c94c2f28e2adb0556c40b
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mlaliga2.png" group-title="Deportes",Movistar LaLiga 2 HD
+http://127.0.0.1:6878/ace/getstream?id=b8eb9c9868d487402569bba2d97a8af113d033fe
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dazn2-alt.png" group-title="Deportes",DAZN LaLiga 2 (OP 2) HD
+http://127.0.0.1:6878/ace/getstream?id=c976c7b37964322752db562b4ad65515509c8d36
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hiper-op2.png" group-title="Deportes",HiperMotion 2 OP 2 HD
+http://127.0.0.1:6878/ace/getstream?id=709075831bf5c41ed0a20dfbd640aab6c28971f8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/f1.png" group-title="Deportes",F1 HD
+http://127.0.0.1:6878/ace/getstream?id=bcf9dc38f92e90a71b87bd54b3bac91b76d09a69
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/f1-op2.png" group-title="Deportes",F1 OP 2 720p
+http://127.0.0.1:6878/ace/getstream?id=ed6188dcbb491efeb2092c1a6199226c27f61727
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mlaliga4.png" group-title="Deportes",Movistar LaLiga 4 HD
+http://127.0.0.1:6878/ace/getstream?id=22178d72e0f255dedd7e56f9474fea879289a6f1
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dazn-op4.png" group-title="Deportes",DAZN LaLiga OP 4 HD
+http://127.0.0.1:6878/ace/getstream?id=0e50439e68aa2435b38f0563bb2f2e98f32ff4b1
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ucl.png" group-title="Deportes",Movistar Liga de Campeones HD
+http://127.0.0.1:6878/ace/getstream?id=97df5b7824948972d041d8ca2a4d29c90b641bc9
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ucl-op2.png" group-title="Deportes",Movistar Liga de Campeones OP 2 HD
+http://127.0.0.1:6878/ace/getstream?id=b028202ff335911db3118bceac027df3e8ef6c32
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ucl-op3.png" group-title="Deportes",Movistar Liga de Campeones OP 3 HD
+http://127.0.0.1:6878/ace/getstream?id=e572a5178ff72eed7d1d751a18b4b3419699f370
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ucl-op4.png" group-title="Deportes",Movistar Liga de Campeones OP 4 HD
+http://127.0.0.1:6878/ace/getstream?id=97df5b7824948972d041d8ca2a4d29c90b641bc9
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ucl2.png" group-title="Deportes",Movistar Liga de Campeones 2 HD
+http://127.0.0.1:6878/ace/getstream?id=74ab4e4ec7e2da001f473ca40893b7307b8029c5
